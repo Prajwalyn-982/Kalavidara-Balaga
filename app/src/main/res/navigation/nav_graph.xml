@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/discoverFragment">
+
+    <fragment
+        android:id="@+id/discoverFragment"
+        android:name="com.example.kalavidarabalaga.ui.DiscoverFragment"
+        android:label="Discover">
+        <action
+            android:id="@+id/action_discover_to_profile"
+            app:destination="@id/troupeProfileFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/troupeProfileFragment"
+        android:name="com.example.kalavidarabalaga.ui.TroupeProfileFragment"
+        android:label="Profile">
+        <argument android:name="troupeName" app:argType="string" android:defaultValue=""/>
+        <argument android:name="troupeArtType" app:argType="string" android:defaultValue=""/>
+        <argument android:name="troupeDistrict" app:argType="string" android:defaultValue=""/>
+        <argument android:name="troupePhone" app:argType="string" android:defaultValue=""/>
+        <argument android:name="troupeEmoji" app:argType="string" android:defaultValue="🥁"/>
+        <argument android:name="troupeMembers" app:argType="integer" android:defaultValue="0"/>
+        <argument android:name="troupeRating" app:argType="float" android:defaultValue="0"/>
+        <argument android:name="troupeAvailable" app:argType="boolean" android:defaultValue="true"/>
+        <argument android:name="troupeId"
+            app:argType="string"
+            android:defaultValue=""/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/calendarFragment"
+        android:name="com.example.kalavidarabalaga.ui.CalendarFragment"
+        android:label="Calendar"/>
+
+    <fragment
+        android:id="@+id/jarFragment"
+        android:name="com.example.kalavidarabalaga.ui.JarFragment"
+        android:label="Jar"/>
+
+</navigation>

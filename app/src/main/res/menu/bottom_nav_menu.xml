@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/discoverFragment"
+        android:icon="@drawable/baseline_group_24"
+        android:title="Discover"/>
+    <item
+        android:id="@+id/calendarFragment"
+        android:icon="@drawable/outline_assignment_24"
+        android:title="Calendar"/>
+    <item
+        android:id="@+id/jarFragment"
+        android:icon="@drawable/outline_account_balance_24"
+        android:title="Jar"/>
+</menu>

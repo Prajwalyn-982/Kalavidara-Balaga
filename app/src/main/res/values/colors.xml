@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="saffron">#D85A30</color>
+    <color name="saffron_dark">#993C1D</color>
+    <color name="saffron_light">#FAECE7</color>
+    <color name="teal">#1D9E75</color>
+    <color name="teal_light">#E1F5EE</color>
+    <color name="gold">#BA7517</color>
+    <color name="gold_light">#FAEEDA</color>
+    <color name="purple">#534AB7</color>
+    <color name="purple_light">#EEEDFE</color>
+    <color name="grey">#888780</color>
+    <color name="grey_light">#F1EFE8</color>
+</resources>

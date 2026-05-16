@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1022376652658",
+    "project_id": "kalavidara-balaga-a0b99",
+    "storage_bucket": "kalavidara-balaga-a0b99.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022376652658:android:e41d86bb53792b01c837eb",
+        "android_client_info": {
+          "package_name": "com.example.kalavidarabalaga"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3PwptWL9J2W0_6n0fat1_ouHzthkdCFE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
